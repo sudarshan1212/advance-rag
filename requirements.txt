@@ -1,0 +1,10 @@
+pypdf
+openai
+python-dotenv
+umap-learn
+langchain-text-splitters
+chromadb
+matplotlib
+numpy
+pandas
+sentence-transformers
